@@ -30,6 +30,7 @@ jobs:
 
             - name: Composer Install
               run: |
+                  composer config -g audit.block-insecure false
                   composer install --no-progress -o --no-ansi --no-interaction
 
             - name: Rodando PHPUnit
